@@ -4,7 +4,7 @@
 
 **By Shub Pixel**
 
-## [Latest release: v1.0.3](https://github.com/susobhon-pixle/FetchPlay/releases/latest)
+## [Latest release: v1.1.0](https://github.com/susobhon-pixle/FetchPlay/releases/latest)
 
 Save public videos from YouTube, Facebook and Instagram in up to **4K at 60 FPS**.
 
