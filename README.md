@@ -25,7 +25,3 @@ Save public videos from YouTube, Facebook and Instagram in up to **4K at 60 FPS*
 - **Future versions:** Use **Check for updates** in FetchPlay or return to this page. These links always point to the latest public release. Install over your existing copy.
 
 Paste or share a video link, select **Search**, choose quality and frame rate, then download. Android saves videos in **Downloads / FetchPlay**. On Windows you can choose a destination folder. Availability depends on the source. Only download videos you have permission to save.
-
-### Third-party components
-
-FetchPlay uses [yt-dlp](https://github.com/yt-dlp/yt-dlp/tree/2026.12.12), [Python](https://www.python.org/), [FFmpeg](https://ffmpeg.org/), [Deno](https://github.com/denoland/deno/tree/v2.9.9), [Qt for Python](https://www.qt.io/qt-for-python), [Android runtime components](https://github.com/yausername/youtubedl-android/tree/0.18.1), [QuickJS](https://bellard.org/quickjs/) and [libwebp](https://github.com/termux/termux-packages/tree/master/packages/libwebp). These components have their own licenses.
