@@ -4,19 +4,19 @@
 
 **By Shub Pixel**
 
-## [Latest release: v1.1.0](https://github.com/susobhon-pixle/FetchPlay/releases/latest)
+## [Latest release: v1.1.0](https://github.com/ShubPixel/FetchPlay/releases/latest)
 
 Save public videos from YouTube, Facebook and Instagram in up to **4K at 60 FPS**.
 
-[![Download for Windows](https://img.shields.io/badge/Windows-Download_EXE-0969da?style=for-the-badge)](https://github.com/susobhon-pixle/FetchPlay/releases/latest/download/FetchPlay-Setup.exe)
-[![Download for Android](https://img.shields.io/badge/Android-Download_APK-08796f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/susobhon-pixle/FetchPlay/releases/latest/download/FetchPlay.apk)
+[![Download for Windows](https://img.shields.io/badge/Windows-Download_EXE-0969da?style=for-the-badge)](https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay-Setup.exe)
+[![Download for Android](https://img.shields.io/badge/Android-Download_APK-08796f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay.apk)
 
 </div>
 
 | Device | Download the latest version |
 | --- | --- |
-| Windows 10 / 11 · 64-bit | **[FetchPlay-Setup.exe](https://github.com/susobhon-pixle/FetchPlay/releases/latest/download/FetchPlay-Setup.exe)** |
-| Android 10+ · ARM64 and ARMv7 | **[FetchPlay.apk](https://github.com/susobhon-pixle/FetchPlay/releases/latest/download/FetchPlay.apk)** |
+| Windows 10 / 11 · 64-bit | **[FetchPlay-Setup.exe](https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay-Setup.exe)** |
+| Android 10+ · ARM64 and ARMv7 | **[FetchPlay.apk](https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay.apk)** |
 
 ### Install or update
 
