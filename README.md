@@ -8,8 +8,10 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9PLPC3SDJ8KQ"><img width="22%" alt="Get FetchPlay on Microsoft Store" src="https://get.microsoft.com/images/en-us%20dark.svg"></a>
-  <a href="https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay-Setup.exe"><img width="32.5%" alt="Download for Windows (EXE)" src="https://img.shields.io/badge/Windows-EXE-0969da?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMSAyMSI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTB2MTBIMHpNMTEgMGgxMHYxMEgxMXpNMCAxMWgxMHYxMEgwek0xMSAxMWgxMHYxMEgxMXoiLz48L3N2Zz4%3D"></a>
-  <a href="https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay.apk"><img width="31.7%" alt="Download for Android (APK)" src="https://img.shields.io/badge/Android-APK-08796f?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+  &emsp;
+  <a href="https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay-Setup.exe"><img width="22%" alt="Download for Windows (EXE)" src="https://raw.githubusercontent.com/ShubPixel/FetchPlay/b09abcd188b19b44d300807e257f2a512c5b8638/windows.png"></a>
+  &emsp;
+  <a href="https://github.com/ShubPixel/FetchPlay/releases/latest/download/FetchPlay.apk"><img width="22%" alt="Download for Android (APK)" src="https://raw.githubusercontent.com/ShubPixel/FetchPlay/b09abcd188b19b44d300807e257f2a512c5b8638/android.png"></a>
 </p>
 
 </div>
