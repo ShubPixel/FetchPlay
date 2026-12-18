@@ -4,7 +4,7 @@
 
 **By Shub Pixel**
 
-## [Latest release: v1.2.0](https://github.com/ShubPixel/FetchPlay/releases/latest)
+## [Latest release: v1.4.0](https://github.com/ShubPixel/FetchPlay/releases/latest)
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9PLPC3SDJ8KQ"><img width="22%" alt="Get FetchPlay on Microsoft Store" src="https://get.microsoft.com/images/en-us%20dark.svg"></a>
