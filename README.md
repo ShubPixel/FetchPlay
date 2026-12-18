@@ -18,7 +18,13 @@
 
 **Microsoft Store** saves direct HTTPS links to MP4 and WebM files in their original quality. The Store handles updates.
 
-**Windows EXE and Android APK** support public YouTube, Facebook and Instagram videos in up to **4K at 60 FPS**.
+**Windows EXE and Android APK** can search public videos from YouTube, Facebook, Instagram, Bluesky and other supported sites. They also accept direct MP4 and WebM links and some embedded players. Paid, private, live and DRM-protected videos are unsupported.
+
+The **Carbon Studio** sidebar opens History, Files and Settings. Switch between light and dark themes, choose a preferred quality and change your download folder. History keeps up to 100 completed downloads on this device. Clear it in History or turn off recording in Settings. Clearing history keeps your videos.
+
+Choose **4K 60 FPS** to select both settings when the source offers them together. Otherwise, **Original** marks the highest available resolution and the highest frame rate at the selected resolution. If the source omits a value, FetchPlay shows **Original** alone and keeps the stream unchanged.
+
+FetchPlay works signed out. Some sites block requests for post details even for public videos. For Reddit, paste the post’s share link or a direct `https://v.redd.it/…` video link. FetchPlay looks for the separate audio track automatically.
 
 ### Install or update the GitHub editions
 
