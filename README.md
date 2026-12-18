@@ -22,13 +22,12 @@ For questions or deletion requests about information you send to support, contac
 # Windows
 
 FetchPlay privacy policy — Microsoft Store edition
-Shub Pixel · Effective December 16, 2026
+Shub Pixel · Updated December 18, 2026
 
 FetchPlay saves direct video files to a folder you choose. No sign-in, advertising or analytics are included. Shub Pixel does not receive your links or videos.
 
 Typing a link, clicking Paste or checking a link’s format happens locally. Paste reads clipboard text only on request. Download connects directly over HTTPS to the selected file host, which receives your IP address, the requested path and query and ordinary HTTP request details. The host may log this information under its own policy. Avoid links containing sensitive information.
 
-The app stores your theme and destination preference locally. It does not maintain a download history. Delete saved videos in File Explorer; files outside app storage may remain after uninstall. Cancelled or failed downloads are removed where possible. A crash may leave a .part file. The Updates button opens Microsoft Store, which is subject to Microsoft’s privacy policy.
+The app stores your preferences locally. Starting with version 1.4, optional history is off by default. If enabled in Settings, it keeps up to 100 completed file paths and save times on your device. Clear history in History. Turning recording off stops new entries. Files lists videos in your selected folder independently of history. Opening a video launches your default player. Delete saved videos in File Explorer; files outside app storage may remain after uninstall. Cancelled or failed downloads are removed where possible. A crash may leave a .part file. The Updates button opens Microsoft Store, which is subject to Microsoft’s privacy policy.
 
 For privacy questions, contact Shub Pixel at https://github.com/ShubPixel/FetchPlay/issues. Issues are public; do not share private links or personal details. GitHub processes support posts under its own terms.
-
