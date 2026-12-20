@@ -22,11 +22,13 @@ For questions or deletion requests about information you send to support, contac
 # Windows
 
 FetchPlay privacy policy — Microsoft Store edition
-Shub Pixel · Updated December 18, 2026
+Shub Pixel · Updated December 20, 2026
 
 FetchPlay saves videos to a folder you choose. No sign-in, advertising or analytics are included. Shub Pixel does not receive your links or videos.
 
-Starting with version 1.4.2, searching a supported public YouTube, Facebook or Instagram link contacts that service and its media providers to identify available video formats and, where available, retrieve a preview thumbnail. Starting with version 1.4.3, that thumbnail may be shown in the app. Downloading contacts them again to retrieve the selected video and audio. FetchPlay does not import browser cookies or account credentials. It may temporarily store separate tracks in the selected folder while combining them.
+Starting with version 1.4.4, searching a supported public link from YouTube, Facebook, Instagram, TikTok, Reddit, X (Twitter) or other supported sites contacts that service and its media providers to identify available video formats and, where available, retrieve a preview thumbnail. Starting with version 1.4.3, that thumbnail may be shown in the app. Downloading contacts them again to retrieve the selected video and audio. FetchPlay does not import browser cookies or account credentials. It may temporarily store separate tracks in the selected folder while combining them.
+
+For public Reddit posts, starting with version 1.4.4, the Store edition includes a Microsoft Edge WebView2 helper that opens the requested post in a temporary isolated browser profile without cookies or account credentials to read its public video and title. If Reddit asks for human verification, a window is shown for manual interaction. The temporary profile is removed after the check. Microsoft Edge WebView2 is subject to Microsoft’s terms and privacy statement.
 
 Typing and pasting a link happens locally. Paste reads clipboard text only on request. Starting with version 1.4.1, Search (or Enter) contacts the HTTPS address you provide to check a file or look for explicit download links in the page. Earlier versions check the address format locally. Download connects over HTTPS to the selected file host, which may be different from the page host. Each contacted host receives your IP address, the requested path and query and ordinary HTTP request details. Hosts may log this information under their own policies. Avoid links containing sensitive information.
 
