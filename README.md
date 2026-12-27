@@ -4,7 +4,7 @@
 
 **By Shub Pixel**
 
-## [Latest release: v1.4.0](https://github.com/ShubPixel/FetchPlay/releases/latest)
+## [Latest release: v1.5.0](https://github.com/ShubPixel/FetchPlay/releases/latest)
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9PLPC3SDJ8KQ"><img width="22%" alt="Get FetchPlay on Microsoft Store" src="https://get.microsoft.com/images/en-us%20dark.svg"></a>
@@ -19,6 +19,8 @@
 **Microsoft Store** saves direct HTTPS links to MP4 and WebM files in their original quality. The Store handles updates.
 
 **Windows EXE and Android APK** can search public videos from YouTube, Facebook, Instagram, Bluesky and other supported sites. They also accept direct MP4 and WebM links and some embedded players. Paid, private, live and DRM-protected videos are unsupported.
+
+**TeraBox:** Paste a public link to one video and select **Search**. Use **Play preview** to watch a clip where available, then choose a quality and **Download video**. If TeraBox only provides a short preview, **Open TeraBox** takes you to the original share to check access. FetchPlay never saves that preview as the full video.
 
 The **Carbon Studio** sidebar opens History, Files and Settings. Switch between light and dark themes, choose a preferred quality and change your download folder. History keeps up to 100 completed downloads on this device. Clear it in History or turn off recording in Settings. Clearing history keeps your videos.
 
